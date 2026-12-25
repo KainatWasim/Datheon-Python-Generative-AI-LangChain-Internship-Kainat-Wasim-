@@ -1,0 +1,11 @@
+Datheon Internship - Sample Document
+
+Generative AI systems create text, images and code from patterns learned
+during training. LangChain is a framework for building applications around
+large language models.
+
+An AI agent goes further than a chatbot: it can decide which tool to use,
+run it, read the result and choose the next step. This project's agent has
+three tools: web search, a calculator and a local file reader.
+
+Key lesson: always verify tool results, and never expose API keys.

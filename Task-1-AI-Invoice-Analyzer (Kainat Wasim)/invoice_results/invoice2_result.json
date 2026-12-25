@@ -1,0 +1,24 @@
+{
+    "invoice_number": "TW-202",
+    "invoice_date": "15 December 2026",
+    "vendor_name": "Tech World",
+    "customer_name": "Sara Ahmed",
+    "currency": "PKR",
+    "items": [
+        {
+            "description": "Keyboard",
+            "quantity": 2.0,
+            "unit_price": 2500.0,
+            "amount": 5000.0
+        },
+        {
+            "description": "Headphones",
+            "quantity": 1.0,
+            "unit_price": 4000.0,
+            "amount": 4000.0
+        }
+    ],
+    "subtotal": 9000.0,
+    "tax": 900.0,
+    "total_amount": 9900.0
+}
